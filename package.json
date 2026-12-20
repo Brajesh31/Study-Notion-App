@@ -5,7 +5,7 @@
   "dependencies": {
     "@ramonak/react-progress-bar": "^5.3.0",
     "@reduxjs/toolkit": "^2.5.0",
-    "axios": "^1.7.9",
+    "axios": "^1.20.0",
     "chart.js": "^4.4.7",
     "concurrently": "^9.1.0",
     "copy-to-clipboard": "^3.3.3",
@@ -22,7 +22,7 @@
     "react-player": "^2.16.0",
     "react-rating-stars-component": "^2.2.0",
     "react-redux": "^9.2.0",
-    "react-router-dom": "^7.4.0",
+    "react-router-dom": "^7.18.8",
     "react-scripts": "5.0.1",
     "react-super-responsive-table": "^6.0.1",
     "react-type-animation": "^3.2.0",
